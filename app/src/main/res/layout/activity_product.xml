@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".ProductActivity"
-    android:background="#F5E8F8">
+    android:background="#2B0031">
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/productRV"
